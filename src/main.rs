@@ -1,9 +1,21 @@
-fn main() {
-    let mut count = 3;
+use std::io;
 
-    while count > 0 {
-        println!("{count}");
-        count = count -1;
+fn main() {
+    let answer = 7;
+
+    loop {
+        println!("숫자를 입력하세요:");
+
+        let mut input = String::new();
+        io::stdin().read_line(&mut input).unwrap();
+        let guess: i32 = input.trim().parse().unwrap();
+        if guess < answer {
+            println!("더 큰 숫자입니다");
+        } else if answer < guess {
+            println!("더 작은 숫자입니다");
+        } else {
+            println!("정답입니다");
+            break;
+        }
     }
-    println!("발사!");
 }

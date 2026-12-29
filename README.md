@@ -16,6 +16,9 @@
 | 08 | [08_gugudan.rs](examples/08_gugudan.rs) | 함수 만들고 부르기 |
 | 09 | [09_bigger.rs](examples/09_bigger.rs) | 값을 돌려주는 함수 |
 | 10 | [10_countdown.rs](examples/10_countdown.rs) | `while` 반복문 |
+| 11 | [11_savings.rs](examples/11_savings.rs) | `while`과 `+=`로 값 늘리기 |
+| 12 | [12_guess_once.rs](examples/12_guess_once.rs) | 숫자 입력받고 비교하기 |
+| 13 | [13_guess_loop.rs](examples/13_guess_loop.rs) | `loop`와 `break`로 맞힐 때까지 반복하기 |
 
 ## 실행 방법
 
