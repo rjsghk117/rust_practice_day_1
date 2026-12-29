@@ -25,6 +25,12 @@ Rust 기초를 단계별로 연습한 기록입니다.
 | 17 | [17_borrow_mut.rs](examples/17_borrow_mut.rs) | `&mut`로 빌려서 고치기 |
 | 18 | [18_struct.rs](examples/18_struct.rs) | `struct`로 값 묶기 |
 | 19 | [19_method.rs](examples/19_method.rs) | `impl`로 메서드 만들기 |
+| 20 | [20_enum_match.rs](examples/20_enum_match.rs) | `enum`과 `match`로 경우 나누기 |
+| 21 | [21_result.rs](examples/21_result.rs) | `Result`로 실패 처리하기 |
+| 22 | [22_even.rs](examples/22_even.rs) | 복습: `for`와 `if`로 짝수 찾기 |
+| 23 | [23_odd_even.rs](examples/23_odd_even.rs) | 복습: `if`와 `else`로 홀짝 구분하기 |
+| 24 | [24_even_sum.rs](examples/24_even_sum.rs) | 복습: 짝수만 골라서 더하기 |
+| 25 | [25_count_multiples.rs](examples/25_count_multiples.rs) | 복습: 조건에 맞는 숫자의 개수 세기 |
 
 ## 실행 방법
 
