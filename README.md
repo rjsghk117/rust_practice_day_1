@@ -1,6 +1,6 @@
-# Rust 기초 연습 🦀
+# Rust 기초 연습 
 
-프로그래밍을 처음 배우면서 Rust 기초를 단계별로 연습한 기록입니다.
+Rust 기초를 단계별로 연습한 기록입니다.
 
 ## 연습 목록
 
@@ -19,6 +19,12 @@
 | 11 | [11_savings.rs](examples/11_savings.rs) | `while`과 `+=`로 값 늘리기 |
 | 12 | [12_guess_once.rs](examples/12_guess_once.rs) | 숫자 입력받고 비교하기 |
 | 13 | [13_guess_loop.rs](examples/13_guess_loop.rs) | `loop`와 `break`로 맞힐 때까지 반복하기 |
+| 14 | [14_guess_game.rs](examples/14_guess_game.rs) | `rand` 크레이트로 숫자 맞히기 게임 완성하기 |
+| 15 | [15_borrow.rs](examples/15_borrow.rs) | 소유권과 `&`로 빌려주기 |
+| 16 | [16_borrow_fn.rs](examples/16_borrow_fn.rs) | 함수에 `&`로 빌려주기 |
+| 17 | [17_borrow_mut.rs](examples/17_borrow_mut.rs) | `&mut`로 빌려서 고치기 |
+| 18 | [18_struct.rs](examples/18_struct.rs) | `struct`로 값 묶기 |
+| 19 | [19_method.rs](examples/19_method.rs) | `impl`로 메서드 만들기 |
 
 ## 실행 방법
 
